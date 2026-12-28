@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#12372f">
+<title>Noor-e-Qadri wa Chishti</title>
+<style>
+:root{--green:#12372f;--green2:#1c4b40;--gold:#d9bd7c;--cream:#f4ecd9;--ink:#21382f}
+*{box-sizing:border-box}body{margin:0;background:#f3efe5;color:var(--ink);font-family:system-ui,-apple-system,Segoe UI,sans-serif}
+header{background:linear-gradient(145deg,#102e29,#1c5144);color:var(--cream);padding:25px 18px 22px;text-align:center;border-bottom:4px solid var(--gold)}
+.brand{font-family:Georgia,serif;color:var(--gold);font-size:25px;line-height:1.2}.sub{font-size:11px;letter-spacing:2px;margin-top:9px;color:#e8d8b1}
+main{max-width:720px;margin:auto;padding:15px 14px 90px}
+.welcome{background:var(--green2);color:#fff;border-radius:18px;padding:18px;margin:0 0 15px}
+.welcome h2{margin:0 0 6px;color:var(--gold);font-family:Georgia,serif}.welcome p{margin:0;font-size:14px;line-height:1.5}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.tile{background:#fff;border:1px solid #e7ddc7;border-radius:15px;padding:15px 12px;text-align:left;min-height:112px;box-shadow:0 2px 8px #253a2c0b;cursor:pointer;color:var(--ink)}
+.tile .ico{font-size:25px}.tile strong{display:block;margin:7px 0 3px;font-size:15px}.tile small{color:#66756c;line-height:1.35}
+.panel{background:#fff;border:1px solid #e6dcc6;border-radius:16px;padding:17px;margin-top:14px}
+h2,h3{font-family:Georgia,serif}h2{font-size:21px;margin:0 0 10px;color:var(--green)}
+p{line-height:1.55}.muted{font-size:12px;color:#69756e}
+.item{padding:12px 0;border-bottom:1px solid #eee7d9}.item:last-child{border:0}
+.arabic{font-size:25px;line-height:1.9;text-align:right;color:#234638}
+button,.btn{border:0;border-radius:12px;background:var(--green);color:white;padding:11px 15px;font-size:14px;cursor:pointer}
+button.secondary{background:#e8ddc4;color:#294338}
+.counter{text-align:center;background:#f8f4e9;border-radius:15px;padding:18px}
+.count{font-size:48px;font-weight:700;color:var(--green);margin:8px}
+nav{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #e5dccb;display:flex;justify-content:space-around;padding:8px 4px calc(8px + env(safe-area-inset-bottom));z-index:4}
+nav button{background:transparent;color:#365449;padding:7px 9px;font-size:12px}
+nav button.active{color:#9b742f;font-weight:700}
+.hidden{display:none!important}.tag{display:inline-block;background:#f2e8d1;color:#765d2e;border-radius:30px;padding:4px 9px;font-size:11px}
+input,select{width:100%;padding:11px;border:1px solid #d9cfbb;border-radius:10px;background:#fff;font-size:15px}
+footer{text-align:center;color:#778178;font-size:11px;padding:20px 5px}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">☾ Noor-e-Qadri wa Chishti</div>
+  <div class="sub">BAGHDAD • PERSIAN INSPIRED • ROOHANI TALEEM</div>
+</header>
+<main>
+<section id="home">
+  <div class="welcome">
+    <h2>السلام علیکم</h2>
+    <p>Ilm, zikr aur achhe akhlaq ka safar. Qadri aur Chishti riwayat ki taleemat ek jagah.</p>
+  </div>
+  <div class="grid">
+    <button class="tile" onclick="show('qadri')"><span class="ico">☪️</span><strong>Qadri Silsila</strong><small>Ghaus-e-Azam ki taleemat</small></button>
+    <button class="tile" onclick="show('chishti')"><span class="ico">✧</span><strong>Chishti Silsila</strong><small>Chishti buzurgon ki taleemat</small></button>
+    <button class="tile" onclick="show('namaz')"><span class="ico">🕌</span><strong>Namaz ki Duayein</strong><small>Masnoon duaein aur azkar</small></button>
+    <button class="tile" onclick="show('special')"><span class="ico">📜</span><strong>Khaas Majmua</strong><small>Chahal Qaaf, Ahad Nama, Qaseeda Ghausia</small></button>
+    <button class="tile" onclick="show('ahlbait')"><span class="ico">🌹</span><strong>Ahl-e-Bait</strong><small>Panjtan Pak aur Maula Ali</small></button>
+    <button class="tile" onclick="show('tasbeeh')"><span class="ico">📿</span><strong>Digital Tasbeeh</strong><small>Apna zikr counter</small></button>
+    <button class="tile" onclick="show('library')"><span class="ico">📚</span><strong>Classical Kitabein</strong><small>Kitab aur hawale</small></button>
+    <button class="tile" onclick="shareApp()"><span class="ico">↗️</span><strong>Share App</strong><small>Doston aur family ke saath share karein</small></button>
+  </div>
+  <div class="panel"><span class="tag">Aaj ka paigham</span><p class="arabic" style="text-align:center">فَاذْكُرُونِي أَذْكُرْكُمْ</p><p style="text-align:center;margin-bottom:4px">“Tum mujhe yaad karo, main tumhein yaad karunga.”</p><p class="muted" style="text-align:center">Qur'an, Surah Al-Baqarah 2:152</p></div>
+</section>
+
+<section id="qadri" class="hidden">
+ <div class="panel"><h2>Qadri Silsila</h2><p>Hazrat Shaykh Abdul Qadir Jilani رحمہ اللہ ki taleemat aur Qadri riwayat ka mutala'a.</p>
+ <div class="item"><strong>Al-Ghunya li-Talibi Tariq al-Haqq</strong><p class="muted">Classical source. Edition, volume aur page verify karke hi detailed content joda jayega.</p></div>
+ <div class="item"><strong>Al-Fath al-Rabbani</strong><p class="muted">Majalis aur naseehat ka mutala'a.</p></div>
+ <div class="item"><strong>Aurad-e-Qadriya</strong><p class="muted">Mukhtalif nuskhe ho sakte hain; verified matn add hona baqi hai.</p></div></div>
+</section>
+<section id="chishti" class="hidden">
+ <div class="panel"><h2>Chishti Silsila</h2><p>Chishti buzurgon ki taleemat, adab, khidmat aur roohani riwayat.</p>
+ <div class="item"><strong>Fawa'id al-Fu'ad</strong><p class="muted">Hazrat Nizamuddin Auliya ke malfuzat. Edition/page verification pending.</p></div>
+ <div class="item"><strong>Chishti riwayat</strong><p class="muted">Mustanad classical sources ke hawale se content joda jayega.</p></div></div>
+</section>
+<section id="namaz" class="hidden">
+ <div class="panel"><h2>Namaz ki Masnoon Duayein</h2>
+ <div class="item"><strong>Sana</strong><div class="arabic">سُبْحَانَكَ اللّٰهُمَّ وَبِحَمْدِكَ</div><p class="muted">Subhanaka Allahumma wa bihamdika…</p><p>Namaz ke shuru mein padhi jane wali Sana. Mukammal matn aur tarjuma agle verified content update mein.</p></div>
+ <div class="item"><strong>Ruku aur sajde ke azkar</strong><p class="muted">Arabic, Roman Urdu, Hindi tarjuma aur hadith reference verify karke add honge.</p></div>
+ <div class="item"><strong>Attahiyyat, Durood-e-Ibrahimi aur Dua-e-Masura</strong><p class="muted">Mukammal matn, pronunciation aur riwayat ke mutabiq variants verify hone ke baad.</p></div></div>
+</section>
+<section id="special" class="hidden">
+ <div class="panel"><h2>Khaas Majmua</h2>
+ <div class="item"><strong>Chahal Qaaf (چهل قاف)</strong><p class="muted">Arabic original • Roman Urdu • Hindi tarjuma • Audio — verified nuskha darkar.</p></div>
+ <div class="item"><strong>Ahad Nama (عہد نامہ)</strong><p class="muted">Mukhtalif matn/nuskhe mil sakte hain. Aapke pasandeeda edition se tasdeeq hogi.</p></div>
+ <div class="item"><strong>Qaseeda Ghausia (قصیدہ غوثیہ)</strong><p class="muted">Hazrat Ghaus-e-Azam se mansoob qaseeda. Arabic matn aur tarjuma reliable edition se verify honge.</p></div>
+ <span class="tag">Matn aur audio abhi add nahi kiye gaye</span></div>
+</section>
+<section id="ahlbait" class="hidden">
+ <div class="panel"><h2>Ahl-e-Bait aur Panjtan Pak</h2><p>Ahl-e-Bait ki seerat, fazilat aur tareekhi maloomat.</p><div class="item"><strong>Maula Ali کرم اللہ وجہہ</strong><p class="muted">Fazail ke saath kitab aur riwayat ka exact hawala diya jayega.</p></div><div class="item"><strong>Panjtan Pak</strong><p class="muted">Qur'an, hadith aur classical sources par mabni mutala'a.</p></div></div>
+</section>
+<section id="tasbeeh" class="hidden">
+ <div class="panel"><h2>Digital Tasbeeh</h2><label for="zikr">Zikr select karein</label><select id="zikr"><option>Astaghfirullah</option><option>SubhanAllah</option><option>Alhamdulillah</option><option>Allahu Akbar</option><option>Durood Sharif</option></select>
+ <div class="counter"><div class="muted">Aapka count</div><div id="count" class="count">0</div><button onclick="increment()">+ Zikr</button> <button class="secondary" onclick="resetCount()">Reset</button></div><p class="muted">Yeh general counter hai; kisi khaas wazifa ki muqarrar tadaad ya hukm nahi batata.</p></div>
+</section>
+<section id="library" class="hidden">
+ <div class="panel"><h2>Classical Kitabein</h2><div class="item"><strong>Qadri</strong><p class="muted">Al-Ghunya, Al-Fath al-Rabbani, Futuh al-Ghayb. Edition aur page numbers verify honge.</p></div><div class="item"><strong>Chishti</strong><p class="muted">Fawa'id al-Fu'ad aur dusre malfuzat. Manuscript/edition details verify honge.</p></div><p class="muted">Is prototype mein copyrighted editions ka scanned text ya unverified quotations shamil nahi.</p></div>
+</section>
+<section id="settings" class="hidden">
+ <div class="panel"><h2>Settings</h2><label for="lang">App language</label><select id="lang"><option>Urdu</option><option>Hindi</option><option>English</option></select><p class="muted">Prototype mein language selector demo ke liye hai; tamam screens ka translation abhi mukammal nahi.</p><button onclick="shareApp()">Share App</button></div>
+</section>
+<footer>بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ<br>Prototype 0.1 • Content verification in progress</footer>
+</main>
+<nav>
+<button class="active" onclick="show('home',this)">⌂<br>Home</button>
+<button onclick="show('qadri',this)">☪<br>Qadri</button>
+<button onclick="show('chishti',this)">✧<br>Chishti</button>
+<button onclick="show('tasbeeh',this)">📿<br>Tasbeeh</button>
+<button onclick="show('settings',this)">⚙<br>More</button>
+</nav>
+<script>
+let count=0;
+function show(id,btn){
+ document.querySelectorAll('main section').forEach(s=>s.classList.add('hidden'));
+ document.getElementById(id).classList.remove('hidden');
+ document.querySelectorAll('nav button').forEach(b=>b.classList.remove('active'));
+ if(btn)btn.classList.add('active');
+ else {let map={home:0,qadri:1,chishti:2,tasbeeh:3,settings:4};document.querySelectorAll('nav button')[map[id]??0].classList.add('active');}
+ window.scrollTo(0,0);
+}
+function increment(){count++;document.getElementById('count').textContent=count}
+function resetCount(){count=0;document.getElementById('count').textContent=count}
+async function shareApp(){
+ const data={title:'Noor-e-Qadri wa Chishti',text:'Noor-e-Qadri wa Chishti – Qadri aur Chishti taleemat ka mobile prototype.'};
+ if(navigator.share){try{await navigator.share(data)}catch(e){}}
+ else if(navigator.clipboard){try{await navigator.clipboard.writeText(data.text);alert('Share text copied. Aap ise WhatsApp par paste kar sakte hain.')}catch(e){alert(data.text)}}
+ else alert(data.text);
+}
+</script>
+</body>
+</html>
