@@ -1,6 +1,12 @@
 Noor-e-Qadri wa Chishti — Android Studio Project
 
-Yeh Android Studio source project hai; APK abhi compile nahi hui hai.
+GitHub Actions se debug APK banane ke liye:
+1. Repository ka Actions tab kholein.
+2. “Build Android APK” workflow chunein aur “Run workflow” dabayein.
+3. Successful run ke Artifacts section se “noor-e-qadri-wa-chishti-debug-apk” download karein.
+4. ZIP extract karke app-debug.apk ko Android phone par install karein.
+
+Yeh debug APK hai, Play Store release ke liye signed nahi hai.
 
 APK banane ke liye computer/laptop par:
 1. Android Studio install karein.
@@ -16,5 +22,4 @@ App label: Noor-e-Qadri wa Chishti
 Bundled library: Parts 1–9
 Credit: Made by Mohd Qadir Ali
 
-Is environment mein Android SDK aur Gradle executable maujood nahi hain, isliye APK yahan compile ya device-test nahi ki ja saki.
 Release se pehle Android device testing, security review, aur Qur'an/Hadith text, Arabic, translations aur references ki qualified scholar se verification zaroor karein.
