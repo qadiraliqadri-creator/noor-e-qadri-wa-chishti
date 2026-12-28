@@ -1,0 +1,20 @@
+Noor-e-Qadri wa Chishti — Android Studio Project
+
+Yeh Android Studio source project hai; APK abhi compile nahi hui hai.
+
+APK banane ke liye computer/laptop par:
+1. Android Studio install karein.
+2. Is ZIP ko extract karke Android Studio mein project folder open karein.
+3. Android SDK Platform 35 install karein (SDK Manager se).
+4. Gradle sync complete hone dein.
+5. Build > Build Bundle(s) / APK(s) > Build APK(s) chunein.
+6. APK yahan milegi: app/build/outputs/apk/debug/app-debug.apk
+
+App ID: com.nooreqadri.app
+Minimum Android: 6.0 (API 23)
+App label: Noor-e-Qadri wa Chishti
+Bundled library: Parts 1–9
+Credit: Made by Mohd Qadir Ali
+
+Is environment mein Android SDK aur Gradle executable maujood nahi hain, isliye APK yahan compile ya device-test nahi ki ja saki.
+Release se pehle Android device testing, security review, aur Qur'an/Hadith text, Arabic, translations aur references ki qualified scholar se verification zaroor karein.
